@@ -1,0 +1,75 @@
+{
+  "profiles": {
+    "Vettica.Maas.App.BankCo.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "",
+        "URL_SANDBOX_BANCOLOMBIA": "https://gw-sandbox-qa.apps.ambientesbc.com/public-partner/sb/",
+        "CONNECTIONSTRINGDB": "REDACTED",
+        "PUBLIC_KEY_CERTIFICATE_BANKCO": "-----BEGIN CERTIFICATE-----MIIEOTCCAyGgAwIBAgIUCBh2Sn22brKB9dv30vk2lCNnzH4wDQYJKoZIhvcNAQELBQAwgasxCzAJBgNVBAYTAkNPMRIwEAYDVQQIDAlBTlRJT1FVSUExETAPBgNVBAcMCE1FREVMTElOMRAwDgYDVQQKDAdNYWFzcGF5MRQwEgYDVQQLDAtCQU5DT0xPTUJJQTElMCMGA1UEAwwcTWFhc3BheS5hcHBzLmFtYmllbnRlc2JjLmNvbTEmMCQGCSqGSIb3DQEJARYXZWZyYWlubWVqaWFzY0BnbWFpbC5jb20wHhcNMjMxMDI2MTY0MjA4WhcNMjQxMDI1MTY0MjA4WjCBqzELMAkGA1UEBhMCQ08xEjAQBgNVBAgMCUFOVElPUVVJQTERMA8GA1UEBwwITUVERUxMSU4xEDAOBgNVBAoMB01hYXNwYXkxFDASBgNVBAsMC0JBTkNPTE9NQklBMSUwIwYDVQQDDBxNYWFzcGF5LmFwcHMuYW1iaWVudGVzYmMuY29tMSYwJAYJKoZIhvcNAQkBFhdlZnJhaW5tZWppYXNjQGdtYWlsLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALz2kr2ibUdJBxhmeLtkcriIXNCwWix8fXOh1m+ia20DzCz+G6i4Blo5Q3x+bItLFT05q//PCJ8xLWjWGi7ZefFqjKo+i0TW+7JyrCa9xxR+Nillym2bd/6RoHpeji4dzLM856sTh8L4XrJC3xUU98INnIvNcELJuyDbDT7LfTFe0l7fno7bl5VCA2PSCGY9lgh7PJygot2j6GUuv+KOOUIpyDChKMppF/KocYvRo0L3ECnZeGp2QUW/U6Gp2FfGpa2jZARNMyaZR3EMexCyEOrevHFQPujoV90brvj75ZWML4ktJT+fEPZMNKch3QcEf6UDHVMhiQbaNZluImQ72wcCAwEAAaNTMFEwHQYDVR0OBBYEFOidZbnYOrBi+l/0XV0FAHnWvYp5MB8GA1UdIwQYMBaAFOidZbnYOrBi+l/0XV0FAHnWvYp5MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBACV8xrd3x6f/jE/HQj89qKIAcG2CO8aWSbdJvkDwT/wLablXWHC7k8p1FonFgEtpwRIO9keiOBqky3zC5S0BloHshIPM/It35llQvtDI1EmlyZwb2+1lll/lESHRtIw+77LuL2idk8G9uILA3/AQ5Z+AfUb2qZ3ThsmhfOfyx5S4l80MGSVoebh7xIfKckDzhTHEqP/XzZS2MjVPd6Gz8zQHJd9XNNBYA7m/DN2k/heGDu0LlVTpEZFEsvMWBAZrz9KvRN/wcF7ttjR6EAFu0DHOS9iE1h2BvZi50SH9/keZWPSZMoVuxaAp8zScGIkZJm/7ZeAk8VanleCjFk+3YGQ=-----END CERTIFICATE-----",
+        "PRIVATE_KEY_CERTIFICATE_BANKCO": "REDACTED"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5008"
+    },
+    "Vettica.Maas.App.BankCo.Api.Development": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development", 
+        "URL_SANDBOX_BANCOLOMBIA": "https://gw-sandbox-qa.apps.ambientesbc.com/public-partner/sb/",
+        "CONNECTIONSTRINGDB": "REDACTED",
+        "PUBLIC_KEY_CERTIFICATE_BANKCO": "-----BEGIN CERTIFICATE-----MIIEOTCCAyGgAwIBAgIUCBh2Sn22brKB9dv30vk2lCNnzH4wDQYJKoZIhvcNAQELBQAwgasxCzAJBgNVBAYTAkNPMRIwEAYDVQQIDAlBTlRJT1FVSUExETAPBgNVBAcMCE1FREVMTElOMRAwDgYDVQQKDAdNYWFzcGF5MRQwEgYDVQQLDAtCQU5DT0xPTUJJQTElMCMGA1UEAwwcTWFhc3BheS5hcHBzLmFtYmllbnRlc2JjLmNvbTEmMCQGCSqGSIb3DQEJARYXZWZyYWlubWVqaWFzY0BnbWFpbC5jb20wHhcNMjMxMDI2MTY0MjA4WhcNMjQxMDI1MTY0MjA4WjCBqzELMAkGA1UEBhMCQ08xEjAQBgNVBAgMCUFOVElPUVVJQTERMA8GA1UEBwwITUVERUxMSU4xEDAOBgNVBAoMB01hYXNwYXkxFDASBgNVBAsMC0JBTkNPTE9NQklBMSUwIwYDVQQDDBxNYWFzcGF5LmFwcHMuYW1iaWVudGVzYmMuY29tMSYwJAYJKoZIhvcNAQkBFhdlZnJhaW5tZWppYXNjQGdtYWlsLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALz2kr2ibUdJBxhmeLtkcriIXNCwWix8fXOh1m+ia20DzCz+G6i4Blo5Q3x+bItLFT05q//PCJ8xLWjWGi7ZefFqjKo+i0TW+7JyrCa9xxR+Nillym2bd/6RoHpeji4dzLM856sTh8L4XrJC3xUU98INnIvNcELJuyDbDT7LfTFe0l7fno7bl5VCA2PSCGY9lgh7PJygot2j6GUuv+KOOUIpyDChKMppF/KocYvRo0L3ECnZeGp2QUW/U6Gp2FfGpa2jZARNMyaZR3EMexCyEOrevHFQPujoV90brvj75ZWML4ktJT+fEPZMNKch3QcEf6UDHVMhiQbaNZluImQ72wcCAwEAAaNTMFEwHQYDVR0OBBYEFOidZbnYOrBi+l/0XV0FAHnWvYp5MB8GA1UdIwQYMBaAFOidZbnYOrBi+l/0XV0FAHnWvYp5MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBACV8xrd3x6f/jE/HQj89qKIAcG2CO8aWSbdJvkDwT/wLablXWHC7k8p1FonFgEtpwRIO9keiOBqky3zC5S0BloHshIPM/It35llQvtDI1EmlyZwb2+1lll/lESHRtIw+77LuL2idk8G9uILA3/AQ5Z+AfUb2qZ3ThsmhfOfyx5S4l80MGSVoebh7xIfKckDzhTHEqP/XzZS2MjVPd6Gz8zQHJd9XNNBYA7m/DN2k/heGDu0LlVTpEZFEsvMWBAZrz9KvRN/wcF7ttjR6EAFu0DHOS9iE1h2BvZi50SH9/keZWPSZMoVuxaAp8zScGIkZJm/7ZeAk8VanleCjFk+3YGQ=-----END CERTIFICATE-----",
+        "PRIVATE_KEY_CERTIFICATE_BANKCO": "REDACTED"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5008"
+    },
+    "Vettica.Maas.App.BankCo.Api.Local": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Local",
+        "URL_SANDBOX_BANCOLOMBIA": "https://gw-sandbox-qa.apps.ambientesbc.com/public-partner/sb/",
+        //"CONNECTIONSTRINGDB": "REDACTED"
+        "CONNECTIONSTRINGDB": "REDACTED"
+        //"CONNECTIONSTRINGDB": "REDACTED"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5008"
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5008/swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5008",
+        "CONNECTIONSTRINGDB": "REDACTED",
+        "URL_SANDBOX_BANCOLOMBIA": "https://gw-sandbox-qa.apps.ambientesbc.com/public-partner/sb/"
+      },
+      "distributionName": ""
+    }
+  },
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:39005",
+      "sslPort": 44358
+    }
+  }
+}

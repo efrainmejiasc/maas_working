@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 5008:5008
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - CONNECTIONSTRINGDB=Server=10.100.20.44;Port=5432;Database=dbVetticaMaas;User Id=postgres;Password=REDACTED;
