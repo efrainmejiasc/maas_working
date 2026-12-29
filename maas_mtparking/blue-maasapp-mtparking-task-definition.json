@@ -1,0 +1,63 @@
+{
+    "family": "blue-maasapp-mtparking",
+    "containerDefinitions": [
+        {
+            "name": "blue-maasapp-mtparking",
+            "image": "",
+            "cpu": 0,
+            "links": [],
+            "portMappings": [
+                {
+                    "name": "blue-mtparking-maasapp-5016",
+                    "containerPort": 5016,
+                    "hostPort": 5016,
+                    "protocol": "tcp",
+                    "appProtocol": "http"
+                }
+            ],
+            "essential": true,
+            "entryPoint": [],
+            "command": [],
+            "environment": [],
+            "environmentFiles": [
+                {
+                    "value": "arn:aws:s3:::blue-maasapp-backend-config/Variables_MS/MTPARKING_VARS.env",
+                    "type": "s3"
+                }
+            ],
+            "mountPoints": [],
+            "volumesFrom": [],
+            "secrets": [],
+            "dnsServers": [],
+            "dnsSearchDomains": [],
+            "extraHosts": [],
+            "dockerSecurityOptions": [],
+            "dockerLabels": {},
+            "ulimits": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "logs-blue-maasapp-mtparking",
+                    "awslogs-create-group": "true",
+                    "awslogs-region": "us-east-1",
+                    "awslogs-stream-prefix": "ecs"
+                },
+                "secretOptions": []
+            },
+            "systemControls": [],
+            "credentialSpecs": []
+        }
+    ],
+    "taskRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "executionRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "networkMode": "awsvpc",
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "256",
+    "memory": "512",
+    "runtimePlatform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+    }
+}

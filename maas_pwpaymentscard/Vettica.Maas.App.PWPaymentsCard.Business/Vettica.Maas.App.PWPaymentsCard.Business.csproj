@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+	  <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="IBusiness\ICroneTask\**" />
+    <EmbeddedResource Remove="IBusiness\ICroneTask\**" />
+    <None Remove="IBusiness\ICroneTask\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Quartz.AspNetCore" Version="3.13.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="6.1.0" />
+    <PackageReference Include="Serilog.Expressions" Version="5.0.0" />
+    <PackageReference Include="Serilog.Formatting.Compact" Version="3.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Common\Vettica.Maas.App.PWPaymentsCard.Common.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Data\Vettica.Maas.App.PWPaymentsCard.Data.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Infrastructure\Vettica.Maas.App.PWPaymentsCard.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

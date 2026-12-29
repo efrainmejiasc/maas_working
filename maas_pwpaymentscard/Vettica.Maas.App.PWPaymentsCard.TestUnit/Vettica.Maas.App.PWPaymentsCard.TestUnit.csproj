@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<IsPackable>false</IsPackable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="FluentAssertions" Version="6.11.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="7.0.16" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.5.0" />
+
+		<!-- ✅ VERSIONES CORRECTAS PARA .NET 6 -->
+		<PackageReference Include="Moq" Version="4.18.4" />
+		<PackageReference Include="xunit" Version="2.4.2" />
+		<PackageReference Include="xunit.runner.visualstudio" Version="2.4.5">
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+			<PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+		<PackageReference Include="coverlet.collector" Version="3.2.0">
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+			<PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Api\Vettica.Maas.App.PWPaymentsCard.Api.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Business\Vettica.Maas.App.PWPaymentsCard.Business.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Common\Vettica.Maas.App.PWPaymentsCard.Common.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Constants\Vettica.Maas.App.PWPaymentsCard.Constants.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Data\Vettica.Maas.App.PWPaymentsCard.Data.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Dtos\Vettica.Maas.App.PWPaymentsCard.Dtos.csproj" />
+		<ProjectReference Include="..\Vettica.Maas.App.PWPaymentsCard.Infrastructure\Vettica.Maas.App.PWPaymentsCard.Infrastructure.csproj" />
+	</ItemGroup>
+
+</Project>

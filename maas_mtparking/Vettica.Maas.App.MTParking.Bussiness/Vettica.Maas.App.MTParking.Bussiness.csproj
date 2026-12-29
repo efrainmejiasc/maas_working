@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Quartz.AspNetCore" Version="3.13.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="6.1.0" />
+    <PackageReference Include="Serilog.Expressions" Version="5.0.0" />
+    <PackageReference Include="Serilog.Formatting.Compact" Version="3.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vettica.Maas.App.MTParking.Common\Vettica.Maas.App.MTParking.Common.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.MTParking.Constants\Vettica.Maas.App.MTParking.Constants.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.MTParking.Data\Vettica.Maas.App.MTParking.Data.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.MTParking.Dtos\Vettica.Maas.App.MTParking.Dtos.csproj" />
+    <ProjectReference Include="..\Vettica.Maas.App.MTParking.Infrastructure\Vettica.Maas.App.MTParking.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="IBusiness\ICroneTask\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Business\BackGroundWorkerBusiness.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,64 @@
+{
+    "containerDefinitions": [
+        {
+            "name": "green-maasapp-routeplanner",
+            "image": "",
+            "cpu": 0,
+            "links": [],
+            "portMappings": [
+                {
+                    "name": "routeplanner-maasapp-5017-tcp",
+                    "containerPort": 5017,
+                    "hostPort": 5017,
+                    "protocol": "tcp",
+                    "appProtocol": "http"
+                }
+            ],
+            "essential": true,
+            "entryPoint": [],
+            "command": [],
+            "environment": [],
+            "environmentFiles": [
+                {
+                    "value": "arn:aws:s3:::green-maasapp-backend-config/Variables_MS/ROUTEPLANNER_VARS.env",
+                    "type": "s3"
+                }
+            ],
+            "mountPoints": [],
+            "volumesFrom": [],
+            "secrets": [],
+            "dnsServers": [],
+            "dnsSearchDomains": [],
+            "extraHosts": [],
+            "dockerSecurityOptions": [],
+            "dockerLabels": {},
+            "ulimits": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-create-group": "true",
+                    "awslogs-group": "logs-green-maasapp-routeplanner",
+                    "awslogs-region": "us-east-1",
+                    "awslogs-stream-prefix": "ecs"
+                },
+                "secretOptions": []
+            },
+            "systemControls": []
+        }
+    ],
+    "family": "green-maasapp-routeplanner",
+    "taskRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "executionRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "networkMode": "awsvpc",
+    "volumes": [],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "1024",
+    "memory": "2048",
+    "runtimePlatform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+    },
+    "tags": []
+}

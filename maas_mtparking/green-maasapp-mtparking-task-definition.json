@@ -1,0 +1,64 @@
+{
+    "containerDefinitions": [
+        {
+            "name": "green-maasapp-mtparking",
+            "image": "",
+            "cpu": 0,
+            "links": [],
+            "portMappings": [
+                {
+                    "name": "mtparking-maasapp-5016-tcp",
+                    "containerPort": 5016,
+                    "hostPort": 5016,
+                    "protocol": "tcp",
+                    "appProtocol": "http"
+                }
+            ],
+            "essential": true,
+            "entryPoint": [],
+            "command": [],
+            "environment": [],
+            "environmentFiles": [
+                {
+                    "value": "arn:aws:s3:::green-maasapp-backend-config/Variables_MS/MTPARKING_VARS.env",
+                    "type": "s3"
+                }
+            ],
+            "mountPoints": [],
+            "volumesFrom": [],
+            "secrets": [],
+            "dnsServers": [],
+            "dnsSearchDomains": [],
+            "extraHosts": [],
+            "dockerSecurityOptions": [],
+            "dockerLabels": {},
+            "ulimits": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-create-group": "true",
+                    "awslogs-group": "logs-green-maasapp-mtparking",
+                    "awslogs-region": "us-east-1",
+                    "awslogs-stream-prefix": "ecs"
+                },
+                "secretOptions": []
+            },
+            "systemControls": []
+        }
+    ],
+    "family": "green-maasapp-mtparking",
+    "taskRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "executionRoleArn": "arn:aws:iam::734173788100:role/executeRole",
+    "networkMode": "awsvpc",
+    "volumes": [],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "256",
+    "memory": "512",
+    "runtimePlatform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+    },
+    "tags": []
+}

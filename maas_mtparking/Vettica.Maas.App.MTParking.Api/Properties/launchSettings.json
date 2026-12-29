@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:49754",
+      "sslPort": 44332
+    }
+  },
+  "profiles": {
+    "Vettica.Maas.App.MTParking.Api": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger/index.html",
+      "applicationUrl": "https://localhost:7026",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "Vettica.Maas.App.MTParking.Api.Development": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger/index.html",
+      "applicationUrl": "https://localhost:7026",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "URL_SANDBOX_MITTE": "https://api.joinmitte.com",
+        "CONNECTIONSTRINGDB": "REDACTED"
+      }
+    },
+    "Vettica.Maas.App.MTParking.Api.Local": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger/index.html",
+      "applicationUrl": "https://localhost:7026",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Local",
+        "URL_SANDBOX_MITTE": "https://api.joinmitte.com",
+        //"CONNECTIONSTRINGDB": "REDACTED"
+        "CONNECTIONSTRINGDB": "REDACTED"
+        //"CONNECTIONSTRINGDB": "REDACTED"
+        //"CONNECTIONSTRINGDB": "REDACTED"//QA
+      }
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "launchUrl": "swagger/index.html",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

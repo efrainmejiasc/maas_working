@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Api", "Vettica.Maas.App.RoutePlanner.Api\Vettica.Maas.App.RoutePlanner.Api.csproj", "{DB2A69B3-AA9D-4720-9F31-6EB42AD441ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Business", "Vettica.Maas.App.RoutePlanner.Business\Vettica.Maas.App.RoutePlanner.Business.csproj", "{200DBE60-28DA-491E-92BE-F6A7823F9D3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Common", "Vettica.Maas.App.RoutePlanner.Common\Vettica.Maas.App.RoutePlanner.Common.csproj", "{6D9F656E-30DB-49D6-9A39-BB48C66C2844}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Constants", "Vettica.Maas.App.RoutePlanner.Constants\Vettica.Maas.App.RoutePlanner.Constants.csproj", "{C6049438-EAD8-4FDA-9CDC-C89FF24EA703}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.DataRelationalModel", "Vettica.Maas.App.RoutePlanner.DataRelationalModel\Vettica.Maas.App.RoutePlanner.DataRelationalModel.csproj", "{08B06EA9-AC3E-40DC-BE61-7AF44AFFE888}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.DataDocumentalModel", "Vettica.Maas.App.RoutePlanner.DataDocumentalModel\Vettica.Maas.App.RoutePlanner.DataDocumentalModel.csproj", "{94CF63CC-FA05-4324-83DD-3C97325B60E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Dtos", "Vettica.Maas.App.RoutePlanner.Dtos\Vettica.Maas.App.RoutePlanner.Dtos.csproj", "{EBBF34EC-2E73-42E9-90F0-56AB02A992B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vettica.Maas.App.RoutePlanner.Infrastructure", "Vettica.Maas.App.RoutePlanner.Infrastructure\Vettica.Maas.App.RoutePlanner.Infrastructure.csproj", "{7E9C74CD-1688-4624-BEFA-ED3207E99CFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB2A69B3-AA9D-4720-9F31-6EB42AD441ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB2A69B3-AA9D-4720-9F31-6EB42AD441ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB2A69B3-AA9D-4720-9F31-6EB42AD441ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB2A69B3-AA9D-4720-9F31-6EB42AD441ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{200DBE60-28DA-491E-92BE-F6A7823F9D3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200DBE60-28DA-491E-92BE-F6A7823F9D3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200DBE60-28DA-491E-92BE-F6A7823F9D3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200DBE60-28DA-491E-92BE-F6A7823F9D3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D9F656E-30DB-49D6-9A39-BB48C66C2844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D9F656E-30DB-49D6-9A39-BB48C66C2844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D9F656E-30DB-49D6-9A39-BB48C66C2844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D9F656E-30DB-49D6-9A39-BB48C66C2844}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6049438-EAD8-4FDA-9CDC-C89FF24EA703}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6049438-EAD8-4FDA-9CDC-C89FF24EA703}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6049438-EAD8-4FDA-9CDC-C89FF24EA703}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6049438-EAD8-4FDA-9CDC-C89FF24EA703}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08B06EA9-AC3E-40DC-BE61-7AF44AFFE888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08B06EA9-AC3E-40DC-BE61-7AF44AFFE888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08B06EA9-AC3E-40DC-BE61-7AF44AFFE888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08B06EA9-AC3E-40DC-BE61-7AF44AFFE888}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94CF63CC-FA05-4324-83DD-3C97325B60E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94CF63CC-FA05-4324-83DD-3C97325B60E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94CF63CC-FA05-4324-83DD-3C97325B60E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94CF63CC-FA05-4324-83DD-3C97325B60E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBBF34EC-2E73-42E9-90F0-56AB02A992B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBBF34EC-2E73-42E9-90F0-56AB02A992B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBBF34EC-2E73-42E9-90F0-56AB02A992B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBBF34EC-2E73-42E9-90F0-56AB02A992B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E9C74CD-1688-4624-BEFA-ED3207E99CFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E9C74CD-1688-4624-BEFA-ED3207E99CFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E9C74CD-1688-4624-BEFA-ED3207E99CFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E9C74CD-1688-4624-BEFA-ED3207E99CFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {096FF01A-A869-4B2E-9F7E-274152DFC1B2}
+	EndGlobalSection
+EndGlobal

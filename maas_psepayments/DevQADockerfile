@@ -1,0 +1,21 @@
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+ENV TZ=America/Bogota
+ENV ASPNETCORE_URLS=http://+:5025
+WORKDIR /app
+EXPOSE 5025
+
+WORKDIR /src
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+COPY . .
+RUN dotnet restore "Client/Vettica.Maas.App.PsePayments.Api/Vettica.Maas.App.PsePayments.Api.csproj"
+COPY . .
+WORKDIR "/Client/Vettica.Maas.App.PsePayments.Api"
+RUN dotnet build "Vettica.Maas.App.PsePayments.Api.csproj" -c Release -o /app/build
+
+FROM build AS publish
+RUN dotnet publish "Vettica.Maas.App.PsePayments.Api.csproj" -c Release -o /app/publish /p:UseAppHost=false
+
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+ENTRYPOINT ["dotnet", "Vettica.Maas.App.PsePayments.Api.dll"]
